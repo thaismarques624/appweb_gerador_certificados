@@ -67,14 +67,17 @@ def main():
 
             if page_num == 0:
                 texto1 = (
-                    f"Certifico que {nome_aluno}, participou do evento {tipo_evento} "
-                    f"como {tipo_participante}, realizado {local_evento}, "
-                    f"no dia {data_evento} com a duração de {duracao_evento}."
+                    f"Certificamos que {nome_aluno} participou {tipo_evento}, "
+                    f"na condição de {tipo_participante}, realizado(a) em {local_evento}, "
+                    f"no dia {data_evento}, com carga horária de {duracao_evento}."
+
                 )
 
                 data_emissao = datetime.datetime.now().strftime("%d/%m/%Y")
                 texto2 = f"Emitido em João Pessoa, {data_emissao}."
-                texto = texto1 + "\n" + texto2
+                texto = texto1 + " \n " + texto2
+
+                
 
                 font_size = 18
                 frame_x = 30
